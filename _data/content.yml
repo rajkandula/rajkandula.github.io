@@ -120,8 +120,8 @@ projects:
     blurb: "Software for churches: a church website and member app with giving, event booking, a Bible reader with notes, and push notifications, plus an LLM pipeline that turns sermon captions into posts."
     tags: ["Cloudflare Workers", "D1 · R2", "Workers AI"]
     featured: true
-  - name: "SolarFlow"
-    url: "https://github.com/rajkandula/SolarFlow"
+  - name: "RAG eval harness"
+    url: "https://github.com/rajkandula/rag-eval-harness"
     link_label: "View on GitHub"
-    blurb: "Sales-process software for solar teams, coordinating sales reps, clients, operations managers and construction crews from first contact to installation."
-    tags: ["JavaScript", "Handlebars"]
+    blurb: "Scores four ways of finding the right document on the BEIR SciFact benchmark (5,183 abstracts, 300 queries): BM25 written from scratch, dense embeddings, a hybrid, and a reranker. Dense search beat BM25 by 0.049 nDCG@10, and the reranker added 1.8 seconds a query for no measurable gain."
+    tags: ["Python", "ONNX", "Retrieval"]
