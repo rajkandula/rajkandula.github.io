@@ -1,0 +1,127 @@
+# Structured site content, rendered by the custom layouts.
+
+profile:
+  name: "Charan Raj Kandula"
+  role: "Founder & Software Engineer"
+  tagline: "I design and build software end to end: a developer cloud, AI pipelines, and full-stack apps on Cloudflare Workers."
+  intro: "Founder and software engineer. I designed, built, and launched Harakumo, a developer cloud, as its solo founder, and I build software for churches as Chapelpath. Since 2023 I have also built BibleWrite, a free Bible-reading platform."
+  location: "Jersey City, NJ"
+  email: "kandulacharanraj@gmail.com"
+  photo: "/images/profile.png"
+  resume: "/files/Charan_Raj_Kandula_Resume.pdf?v=2026-12-24"
+
+socials:
+  - name: GitHub
+    url: "https://github.com/rajkandula"
+    icon: github
+  - name: LinkedIn
+    url: "https://www.linkedin.com/in/kandula-charan-raj"
+    icon: linkedin
+  - name: X
+    url: "https://x.com/CharanRaj862125"
+    icon: x
+  - name: YouTube
+    url: "https://www.youtube.com/@create-develop"
+    icon: youtube
+  - name: Website
+    url: "https://charan-raj-kandula.com"
+    icon: globe
+
+focus:
+  - title: "AI platform engineering"
+    body: "A model gateway for Anthropic, OpenAI, Google, and xAI, agents, vector search, and memory stores, plus an MCP server with 190+ tools that lets AI assistants deploy apps and manage databases, storage, and domains."
+    icon: cpu
+  - title: "Full-stack product delivery"
+    body: "Next.js apps on Cloudflare Workers (D1, R2, Durable Objects, Queues, Containers, Workers AI), from the first commit to production. Harakumo's first public release came 7 weeks after its first commit."
+    icon: layers
+  - title: "Platform foundations"
+    body: "Workspaces with roles, API keys, two-factor sign-in, audit logs, usage metering, and plan limits; Stripe subscriptions, Connect payouts, and 12+ webhook event types; a typed SDK and CLI on npm."
+    icon: shield
+
+skills:
+  - group: "Languages"
+    items: ["JavaScript", "TypeScript", "Python", "SQL", "Java", "Swift"]
+  - group: "Web and mobile"
+    items: ["Next.js", "React", "Node.js", "REST APIs", "Android", "iOS (SwiftUI)", "Electron", "WebRTC", "Socket.IO"]
+  - group: "AI/ML"
+    items: ["LLM APIs (Claude, OpenAI, Gemini, Llama)", "Agents", "MCP", "Structured outputs", "RAG and retrieval evaluation", "Vector search", "Speech-to-text", "LoRA fine-tuning", "PyTorch"]
+  - group: "Cloud and tools"
+    items: ["Cloudflare Workers (D1, R2, KV, Durable Objects, Queues, Containers, Workers AI, Vectorize, Stream)", "MongoDB", "Stripe", "Docker", "Kubernetes", "AWS", "GCP", "CI/CD", "Git"]
+  - group: "AI dev tools"
+    items: ["Claude Code", "Cursor", "Codex"]
+
+experience:
+  - company: "Harakumo"
+    role: "Solo Founder & Software Engineer"
+    location: "Jersey City, NJ"
+    period: "Jul 2026 — Present"
+    current: true
+    bullets:
+      - "Built a developer cloud from scratch: hosting, edge functions, SQL, storage, domains, sign-in, payments, email, and video."
+      - "Shipped the first public release 7 weeks after the first commit and grew it to ~70 sign-ups, 26 live apps, and first paying customers; work directly with users on feature requests, deadlines, and bug fixes."
+      - "Wrote 450+ API endpoints and 6,900+ automated tests across the app, API, build-runner, and inbound-mail Workers."
+      - "Built an MCP server with 190+ tools that lets Claude and other assistants deploy apps and manage databases, storage, and domains, with read and write split into separate tools so clients can confirm changes."
+      - "Built the AI layer (model gateway for Anthropic, OpenAI, Google, and xAI; agents; vector search; memory stores) and published a typed, zero-dependency SDK and CLI on npm (@harakumo/sdk, @harakumo/cli)."
+      - "Built multi-tenant controls (workspaces with roles, API keys, two-factor sign-in, audit logs, usage metering, plan limits) and Stripe billing with subscriptions, Connect payouts, and 12+ webhook event types."
+      - "Tech: JavaScript, Next.js, Cloudflare Workers, D1, R2, Durable Objects, Queues, Containers, Workers AI, Stripe"
+  - company: "Chapelpath"
+    role: "Solo Founder & Software Engineer"
+    location: "Jersey City, NJ"
+    period: "Jul 2025 — Present"
+    current: true
+    bullets:
+      - "Built and run a church's website and member app: giving, event booking, a Bible reader with notes, and push notifications. Freelance church work from July 2025, launched as Chapelpath in November 2026; serves two churches."
+      - "Built an LLM pipeline that drafts posts from YouTube sermon captions and drops scripture the transcript does not support."
+      - "Tech: TypeScript, Next.js, Cloudflare Workers, D1, R2, Workers AI, Llama 3.3 70B, structured outputs"
+  - company: "BibleWrite"
+    role: "Founder & Software Engineer"
+    location: "Jersey City, NJ"
+    period: "Jan 2023 — Present"
+    current: true
+    bullets:
+      - "Built a free Bible reader in JavaScript and relaunched it in 2025 with 100+ pages and 200+ API routes: reading plans, devotions, games, podcast series, and visual Bible stories for kids; ~80 users."
+      - "Built AI pipelines that generate trivia, verse images, and songs with Claude, Gemini, OpenAI, xAI, and Lyria."
+      - "Tech: TypeScript, Next.js, React, Cloudflare D1 (migrated from MongoDB)"
+  - company: "Synactive India Pvt Ltd"
+    role: "Intern → Junior Software Developer, Android"
+    location: "Hyderabad, India"
+    period: "Jan 2020 — Jan 2021"
+    bullets:
+      - "Built front-end screens in Android Studio and integrated them into the company's existing app."
+      - "Researched libraries and built an in-app document viewer that kept users' files and data away from third-party apps."
+      - "Reviewed crash logs daily, traced crashes to specific devices and Android versions, fixed them, and kept the team updated."
+
+education:
+  - school: "Stevens Institute of Technology"
+    degree: "M.S., Computer Science"
+    location: "Hoboken, NJ"
+    period: "Jan 2022 — May 2023"
+  - school: "Mahatma Gandhi Institute of Technology"
+    degree: "B.Tech, Computer Science"
+    location: "Hyderabad, India"
+    period: "Jun 2016 — Oct 2020"
+
+projects:
+  - name: "Harakumo"
+    url: "https://harakumo.com"
+    link_label: "harakumo.com"
+    blurb: "A developer cloud in one place — deployments, databases, storage, functions, vector collections, memory stores, AI agents, domains and payments, with an SDK, CLI and REST API."
+    tags: ["Next.js", "JavaScript", "Cloudflare Workers", "D1 · R2 · Durable Objects", "Stripe"]
+    featured: true
+  - name: "BibleWrite"
+    url: "https://biblewrite.com"
+    link_label: "biblewrite.com"
+    blurb: "A free Bible-reading platform with about 80 users: reading plans, devotions, games, podcast series, and visual Bible stories for kids, plus AI-generated trivia, verse images, and songs."
+    tags: ["Next.js", "TypeScript", "Cloudflare D1"]
+    featured: true
+  - name: "Chapelpath"
+    url: "https://chapelpath.com"
+    link_label: "chapelpath.com"
+    blurb: "Software for churches: a church website and member app with giving, event booking, a Bible reader with notes, and push notifications, plus an LLM pipeline that turns sermon captions into posts."
+    tags: ["Cloudflare Workers", "D1 · R2", "Workers AI"]
+    featured: true
+  - name: "SolarFlow"
+    url: "https://github.com/rajkandula/SolarFlow"
+    link_label: "View on GitHub"
+    blurb: "Sales-process software for solar teams, coordinating sales reps, clients, operations managers and construction crews from first contact to installation."
+    tags: ["JavaScript", "Handlebars"]

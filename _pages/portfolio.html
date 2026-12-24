@@ -1,0 +1,25 @@
+---
+layout: base
+title: "Projects"
+permalink: /portfolio/
+---
+{% assign c = site.data.content %}
+<div class="wrap page-head">
+  <h1>Projects</h1>
+  <p>Production platforms, tooling, and things built to scratch an itch.</p>
+</div>
+<div class="wrap" style="padding-bottom:56px">
+  <div class="grid grid--2" style="margin-top:30px">
+    {% for p in c.projects %}
+    <article class="card proj">
+      <div class="proj__top">
+        <h3>{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+        {% if p.featured %}<span class="star">Featured</span>{% endif %}
+      </div>
+      <p>{{ p.blurb }}</p>
+      <div class="tags">{% for t in p.tags %}<span class="tag">{{ t }}</span>{% endfor %}</div>
+      {% if p.url %}<a class="proj__link" href="{{ p.url }}" target="_blank" rel="noopener">{{ p.link_label | default: "Visit" }} {% include icon.html name="arrow" %}</a>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</div>

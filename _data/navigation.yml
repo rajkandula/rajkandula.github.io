@@ -1,0 +1,13 @@
+# main links
+main:
+  - title: "Home"
+    url: /
+
+  - title: "Projects"
+    url: /portfolio/
+
+  - title: "Experience"
+    url: /cv/
+
+  - title: "Publications"
+    url: /publications/

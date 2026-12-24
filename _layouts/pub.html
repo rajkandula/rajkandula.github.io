@@ -1,0 +1,31 @@
+---
+layout: base
+---
+{% assign vote_key = page.votes_key | default: page.slug %}
+<div class="wrap page-head">
+  <span class="pub__venue">{{ page.venue }} · {{ page.date | date: "%B %Y" }}</span>
+  <h1 style="margin-top:10px">{{ page.title }}</h1>
+</div>
+<div class="wrap" style="padding-bottom:56px">
+  <div class="prose">
+    {% include paper-votes.html key=vote_key %}
+    {{ content }}
+    {% if page.paperurl %}
+    <div class="btns" style="margin-top:28px">
+      <button type="button" class="btn" data-preview-toggle="paper-preview" aria-expanded="true">{% include icon.html name="doc" %} <span data-label>Hide preview</span></button>
+      <a class="btn btn--primary" href="{{ page.paperurl }}">{% include icon.html name="doc" %} Download PDF</a>
+    </div>
+    <div class="paper-preview" id="paper-preview">
+      <div class="pdfv" data-pdf="{{ page.paperurl }}" aria-label="Preview of {{ page.title | escape }}"></div>
+      <p class="paper-preview__fallback">Trouble viewing? <a href="{{ page.paperurl }}">Open the PDF</a>.</p>
+    </div>
+    {% endif %}
+    {% if page.citation %}
+    <h2>Citation</h2>
+    <p style="color:var(--text-muted);font-size:.93rem">{{ page.citation }}</p>
+    {% endif %}
+    {% include paper-comments.html %}
+  </div>
+</div>
+<script src="{{ '/assets/js/paper-votes.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+<script src="{{ '/assets/js/paper-viewer.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
