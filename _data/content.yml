@@ -8,7 +8,7 @@ profile:
   location: "Jersey City, NJ"
   email: "kandulacharanraj@gmail.com"
   photo: "/images/profile.png"
-  resume: "/files/Charan_Raj_Kandula_Resume.pdf?v=2026-12-25"
+  resume: "/files/Charan_Raj_Kandula_Resume.pdf?v=2026-12-26"
 
 socials:
   - name: GitHub
@@ -59,7 +59,7 @@ experience:
     bullets:
       - "Built a developer cloud from scratch: hosting, edge functions, SQL, storage, domains, sign-in, payments, email, and video."
       - "Shipped the first public release 7 weeks after the first commit and grew it to ~70 sign-ups, 26 live apps, and first paying customers; work directly with users on feature requests, deadlines, and bug fixes."
-      - "Wrote 450+ API endpoints and 6,900+ automated tests across the app, API, build-runner, and inbound-mail Workers."
+      - "Built 450+ API endpoints and 6,900+ automated tests with Claude Code, across the app, API, build, and mail Workers."
       - "Built an MCP server with 190+ tools that lets Claude and other assistants deploy apps and manage databases, storage, and domains, with read and write split into separate tools so clients can confirm changes."
       - "Built the AI layer (model gateway for Anthropic, OpenAI, Google, and xAI; agents; vector search; memory stores) and published a typed, zero-dependency SDK and CLI on npm (@harakumo/sdk, @harakumo/cli)."
       - "Built multi-tenant controls (workspaces with roles, API keys, two-factor sign-in, audit logs, usage metering, plan limits) and Stripe billing with subscriptions, Connect payouts, and 12+ webhook event types."
